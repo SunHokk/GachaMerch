@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "326669238880",
+    "project_id": "honkai-star-retail-498409",
+    "storage_bucket": "honkai-star-retail-498409.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:326669238880:android:dd99bff705914f51cb3905",
+        "android_client_info": {
+          "package_name": "com.yoloverse.honkai_star_retail"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "326669238880-ndc4132pmguqk74m7dv4blf8f05vfcin.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJgDmtN4lUSYBjkKZdigvHfj4atlQpDs4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "326669238880-ndc4132pmguqk74m7dv4blf8f05vfcin.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
